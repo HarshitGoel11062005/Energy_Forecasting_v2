@@ -1,0 +1,3 @@
+# Optional: enables the LSTM model locally (Python 3.9-3.12 recommended)
+-r requirements.txt
+tensorflow-cpu>=2.15
